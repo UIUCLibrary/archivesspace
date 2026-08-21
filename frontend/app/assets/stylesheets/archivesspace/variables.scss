@@ -2,59 +2,59 @@
 $headings-font-weight: 500 !default;
 
 // updated vars
-$white: white;
-$input-border: #878787;
-$btn-default-border: $input-border;
+$white: white !default;
+$input-border: #878787 !default;
+$btn-default-border: $input-border !default;
 
 // deprecated bootstrap 2.x vars
 // lets phase these out
 
-$navbarBackgroundHighlight: #fff;
-$navbarBackground: darken($navbarBackgroundHighlight, 5%);
-$errorBackground: #f2dede;
-$successBackground: #dff0d8;
-$errorText: #b94a48;
-$infoText: #3a87ad;
-$successText: #468847;
-$warningText: #c09853;
-$inputBackground: $white;
-$btnBackground: $white;
-$btnBackgroundHighlight: darken($white, 10%);
-$linkColor: #08c;
-$btnPrimaryBackground: $linkColor;
-$tableBackgroundHover: #f5f5f5; // for hover
-$baseLineHeight: 20px;
-$baseFontSize: 14px;
-$sansFontFamily: 'Helvetica Neue', helvetica, arial, sans-serif;
-$baseFontFamily: $sansFontFamily;
+$navbarBackgroundHighlight: #fff !default;
+$navbarBackground: darken($navbarBackgroundHighlight, 5%) !default;
+$errorBackground: #f2dede !default;
+$successBackground: #dff0d8 !default;
+$errorText: #b94a48 !default;
+$infoText: #3a87ad !default;
+$successText: #468847 !default;
+$warningText: #c09853 !default;
+$inputBackground: $white !default;
+$btnBackground: $white !default;
+$btnBackgroundHighlight: darken($white, 10%) !default;
+$linkColor: #08c !default;
+$btnPrimaryBackground: $linkColor !default;
+$tableBackgroundHover: #f5f5f5 !default; // for hover
+$baseLineHeight: 20px !default;
+$baseFontSize: 14px !default;
+$sansFontFamily: 'Helvetica Neue', helvetica, arial, sans-serif !default;
+$baseFontFamily: $sansFontFamily !default;
 
 // Grays
 // -------------------------
-$black: #000;
-$grayDarker: #222;
-$grayDark: #333;
-$gray: #555;
-$grayLight: #999;
-$grayLighter: #e7e7e7;
-$white: #fff;
-$bsFormControlBorderColor: #ced4da;
-$bsCoolGray: #e9ecef;
-$asFormHeadingBg: #f6f6f6;
+$black: #000 !default;
+$grayDarker: #222 !default;
+$grayDark: #333 !default;
+$gray: #555 !default;
+$grayLight: #999 !default;
+$grayLighter: #e7e7e7 !default;
+$white: #fff !default;
+$bsFormControlBorderColor: #ced4da !default;
+$bsCoolGray: #e9ecef !default;
+$asFormHeadingBg: #f6f6f6 !default;
 
 // Accent colors
 // -------------------------
-$blue: #006f9b;
-$blueDark: #0064cd;
-$green: #398439;
-$red: #9d261d;
-$yellow: #ffc40d;
-$orange: #f89406;
-$pink: #c3325f;
-$purple: #7a43b6;
+$blue: #006f9b !default;
+$blueDark: #0064cd !default;
+$green: #398439 !default;
+$red: #9d261d !default;
+$yellow: #ffc40d !default;
+$orange: #f89406 !default;
+$pink: #c3325f !default;
+$purple: #7a43b6 !default;
 
 // override bootstrap for accessibility
-$info: #60c2ef;
+$info: #60c2ef !default;
 
 :root {
-  --bs-text-body: #212529;
+  --bs-text-body: #212529 !default;
 }

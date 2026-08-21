@@ -4,3 +4,5 @@
 //= link_directory ../stylesheets .css
 //= link_directory ../../../vendor/assets/javascripts
 //= link largetree.js
+
+//= link themes/illinois/application.css

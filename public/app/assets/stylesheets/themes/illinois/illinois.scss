@@ -1,0 +1,45 @@
+#header .logo {
+    padding: 0.1rem !important;
+}
+
+//== ArchivesSpace overrides
+//
+
+//aspace.scss
+#submit_search {
+  width: 100%;
+  font-size: 16px;
+  background-color: $primary-color;
+}
+
+.load-all__label-toggle {
+  background: $midblue;
+}
+
+.top-bar {
+  border-top: none;
+  border-bottom: none;
+
+  .navbar-nav {
+    > li {
+        padding-bottom: 0px !important;
+        padding-left: 0px !important;
+        padding-right: 0px !important;
+       > a.nav-link {
+        padding-left: .75rem;
+        padding-right: .75rem;
+        border-bottom: 4px solid transparent;
+        &:hover,
+        &:focus {
+            background-color: white;
+            border-bottom: 4px solid $il-orange;
+        }
+      }
+    }
+  }  
+}
+
+//bootstrap-overrides.scss
+.btn-primary {
+  color: white !important;
+}

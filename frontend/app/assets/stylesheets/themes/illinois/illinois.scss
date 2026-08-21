@@ -1,0 +1,102 @@
+//== Default overrides
+//
+body {
+  background: $ilw-header-menu--background;
+}
+
+.badge {
+  background-color: $info;
+  color: white;
+}
+
+//== ArchivesSpace overrides
+//
+
+// buttons.scss
+.btn-default.bulktypebtn.active {
+  color: #fff;
+  background-color: $il-blue;
+  border-color: $il-blue-darker-1;
+}
+
+// form.scss
+.is-representative {
+  .is-representative-label {
+    border-color: $info;
+  }
+}
+
+// sidebar.scss
+.as-nav-list {
+  > li {
+    &.active > a {
+      background-color: $info;
+
+      &:hover,
+      &:focus {
+        background-color: $info;
+      }
+
+    }
+  }
+}
+
+.as-nav-list > li > a.active {
+  background-color: $info;
+}
+
+// jobs.scss
+#files {
+  &.incoming {
+    border: 2px dashed $il-arches;
+  }
+
+  &.active {
+    border: 2px solid $il-arches;
+  }
+}
+
+// token-input.scss
+.token,
+li.token-input-token {
+  @include gradient-y(
+    $start-color: $il-blue-30,
+    $end-color: $il-blue-50,
+    $start-percent: 0%,
+    $end-percent: 100%
+  );
+
+  border: 1px solid $il-arches-80;
+}
+
+.token {
+  background-color: $info;
+  &:hover {
+    @include vertical($il-arches, $il-arches-70);
+    @include transition('linear .2s');
+  }
+}
+
+div.token-input-dropdown ul li.token-input-selected-dropdown-item {
+  background: $primary;
+  color: #fff;
+}
+
+// rde.scss
+#rde_form {
+  th {
+    &.sticky {
+      @include vertical($il-arches-95, $il-arches-90);
+    }
+  }
+  .last-focused {
+    td {
+      background-color: $il-arches-95;
+    }
+  }
+}
+
+// common.scss
+.bg-bsCoolGray {
+  background-color: white;
+}

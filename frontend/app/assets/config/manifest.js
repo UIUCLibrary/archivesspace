@@ -12,3 +12,5 @@
 //= link codemirror/util/simple-hint.js
 //= link tablesorter/jquery.tablesorter.min.js
 //= link largetree.js
+
+//= link themes/illinois/application.css

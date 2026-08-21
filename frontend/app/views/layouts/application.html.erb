@@ -31,7 +31,11 @@
     SHOW_IDENTIFIERS_IN_TREE = <%= AppConfig[:display_identifiers_in_largetree_container] %>;
   </script>
 
-  <%= stylesheet_link_tag    'application', media: 'all' %>
+	<% if AppConfig[:frontend_theme] != 'default' %>
+		<%= stylesheet_link_tag    "themes/#{AppConfig[:frontend_theme]}/application", media: 'all' %>
+	<% else %>
+		<%= stylesheet_link_tag    'application', media: 'all' %>
+	<% end %>
   <%= javascript_include_tag "application" %>
   <%= include_controller_js %>
 

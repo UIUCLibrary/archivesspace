@@ -1,14 +1,14 @@
 $theme-colors: (
   'primary': #3a87ad,
-);
+) !default;
 
-$sans-font: 'PT Sans', 'Helvetica Neue', helvetica, arial, sans-serif;
-$serif-font: 'Roboto Slab', serif;
-$font-family-serif: $serif-font;
+$sans-font: 'PT Sans', 'Helvetica Neue', helvetica, arial, sans-serif !default;
+$serif-font: 'Roboto Slab', serif !default;
+$font-family-serif: $serif-font !default;
 
-$text-color: $darkest;
-$input-color-placeholder: #767676;
+$text-color: $darkest !default;
+$input-color-placeholder: #767676 !default;
 
-$fi-path: 'foundation-icon-fonts';
+$fi-path: 'foundation-icon-fonts' !default;
 
-$row-width: 100%;
+$row-width: 100% !default;
