@@ -134,7 +134,8 @@ Sequel.migration do
     TYPE_ID_RANGE = get_enum_value_id("date_type_structured", "range")
 
     # figure out which FK is defined, so we can create the right relationship later
-    self[:date].order(:id).paged_each do |r|
+    # use key-based pagination to avoid skipping records when deletions cause row positions to shift
+    self[:date].order(:id).paged_each(strategy: :filter) do |r|
       if r[:agent_person_id]
         rel = :agent_person_id
       elsif r[:agent_family_id]
